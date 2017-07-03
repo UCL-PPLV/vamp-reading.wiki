@@ -19,12 +19,12 @@ This repository is dedicated to the reading group meetings on the subject of Ver
 
 ### July-August 2017
 
-* [Probabilistic Relational Verification for Cryptographic Implementations](https://github.com/UCL-PPLV/vamp-reading/tree/master/Papers/July-August-2017/Barthe-al-POPL14.pdf)
-* [Compositional Shape Analysis by means of Bi-Abduction](Papers/July-August-2017/Calcagno-al-POPL09.pdf)
-* [From Network Interface to Multithreaded Web Applications](Papers/July-August-2017/Chlipala-POPL15.pdf)
-* [Fiat: Deductive Synthesis of Abstract Data Types in a Proof Assistant](Papers/July-August-2017/Delaware-al-POPL15.pdf)
-* [PSYNC: A partially synchronous language for fault-tolerant distributed algorithms](Papers/July-August-2017/Dragoi-al-POPL16.pdf)
-* [Deep Specifications and Certified Abstraction Layers](Papers/July-August-2017/Gu-al-POPL15.pdf)
-* [CakeML: A Verified Implementation of ML](Papers/July-August-2017/Kumar-al-POPL14.pdf)
-* [Program Synthesis from Polymorphic Refinement Types](Papers/July-August-2017/Polikarpova-al-PLDI16.pdf)
+* [Probabilistic Relational Verification for Cryptographic Implementations](Barthe-al-POPL14.pdf)
+* [Compositional Shape Analysis by means of Bi-Abduction](Calcagno-al-POPL09.pdf)
+* [From Network Interface to Multithreaded Web Applications](Chlipala-POPL15.pdf)
+* [Fiat: Deductive Synthesis of Abstract Data Types in a Proof Assistant](Delaware-al-POPL15.pdf)
+* [PSYNC: A partially synchronous language for fault-tolerant distributed algorithms](Dragoi-al-POPL16.pdf)
+* [Deep Specifications and Certified Abstraction Layers](Gu-al-POPL15.pdf)
+* [CakeML: A Verified Implementation of ML](Kumar-al-POPL14.pdf)
+* [Program Synthesis from Polymorphic Refinement Types](Polikarpova-al-PLDI16.pdf)
 

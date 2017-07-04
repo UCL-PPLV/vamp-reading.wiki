@@ -12,10 +12,10 @@ This repository is dedicated to the reading group meetings on the subject of Ver
 | July 19, 2017 | 11:00-12:00 | TBA | George Pirlea | [PSYNC: A partially synchronous language for fault-tolerant distributed algorithms](https://github.com/UCL-PPLV/vamp-reading/blob/master/Dragoi-al-POPL16.pdf) |
 | July 28, 2017  | no meeting | - | - | - |
 | August 2, 2017 | 11:00-12:00 | TBA | Jorge Botto | [CakeML: A Verified Implementation of ML](https://github.com/UCL-PPLV/vamp-reading/blob/master/Kumar-al-POPL14.pdf) |
-| August 9, 2017 | 11:00-12:00 | TBA | TBA | TBA |
-| August 16, 2017 | 11:00-12:00 | TBA | TBA | TBA |
-| August 23, 2017 | 11:00-12:00 | TBA | TBA | TBA |
-| August 30, 2017 | 11:00-12:00 | TBA | TBA | TBA |
+| Aug 9, 2017 | 11:00-12:00 | TBA | TBA | TBA |
+| Aug 16, 2017 | 11:00-12:00 | TBA | TBA | TBA |
+| Aug 23, 2017 | 11:00-12:00 | TBA | TBA | TBA |
+| Aug 30, 2017 | 11:00-12:00 | TBA | TBA | TBA |
 
 ## Papers that We Have Read
 

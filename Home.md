@@ -6,14 +6,16 @@ This repository is dedicated to the reading group meetings on the subject of Ver
 
 ### July-August 2017
 
-* Week of July 10: TBD
-* Week of July 17: TBD
-* Week of July 24 - no meeting (Ilya is travelling)
-* Week of July 31: TBD
-* Week of August 7: TBD
-* Week of August 14: TBD
-* Week of August 21: TBD
-* Week of August 28: TBD
+| Date | Time | Location | Presenter | Paper |
+|:----:|:----:|:--------:|:---------:|:-----:|
+| July 12 2017 | 11:00-12:00 | TBA | Ben Loh | [Compositional Shape Analysis by means of Bi-Abduction](https://github.com/UCL-PPLV/vamp-reading/blob/master/Calcagno-al-POPL09.pdf) |
+| July 19 2017 | 11:00-12:00 | TBA | George Pirlea | [PSYNC: A partially synchronous language ...](https://github.com/UCL-PPLV/vamp-reading/blob/master/Dragoi-al-POPL16.pdf) |
+| July 28 2017  | no meeting | - | - | - |
+| August 2 2017 | 11:00-12:00 | TBA | Jorge Botto | [CakeML: A Verified Implementation of ML](https://github.com/UCL-PPLV/vamp-reading/blob/master/Kumar-al-POPL14.pdf) |
+| August 9 2017 | 11:00-12:00 | TBA | TBA | TBA |
+| August 16 2017 | 11:00-12:00 | TBA | TBA | TBA |
+| August 23 2017 | 11:00-12:00 | TBA | TBA | TBA |
+| August 30 2017 | 11:00-12:00 | TBA | TBA | TBA |
 
 ## Papers that We Have Read
 

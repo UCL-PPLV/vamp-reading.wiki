@@ -1,4 +1,4 @@
-Welcome to the vamp-reading club.
+Welcome to the **VAMP Reading** club.
 
 This repository is dedicated to the reading group meetings on the subject of Verification and Mechanized Proofs, conducted by the members of UCL CS department.
 

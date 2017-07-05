@@ -1,6 +1,6 @@
 Welcome to the **VAMP Reading** club.
 
-This repository is dedicated to the reading group meetings on the subject of Verification and Mechanized Proofs, conducted by the members of UCL CS department.
+This collection of wiki pages and references is dedicated to the reading group meetings on the subject of Verification and Mechanized Proofs, conducted by the members of UCL CS department.
 
 ## Meetings and Topics
 

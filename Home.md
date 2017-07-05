@@ -17,6 +17,11 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 | 23/08/2017 | 11:00-12:00 | TBA | TBA | TBA |
 | 30/08/2017 | 11:00-12:00 | TBA | TBA | TBA |
 
+## On Giving Research Talks
+
+* [How to Give Talks that People Can Follow](https://github.com/UCL-PPLV/vamp-reading/blob/master/Slides/plmw_derek_dreyer.pdf) by Derek Dreyer
+* [How to give a great research talk](https://www.microsoft.com/en-us/research/academic-program/give-great-research-talk/) by Simon Peyton Jones
+
 ## Papers that We Have Read
 
 ### July-August 2017

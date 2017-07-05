@@ -8,10 +8,10 @@ This repository is dedicated to the reading group meetings on the subject of Ver
 
 | Date | Time | Location | Presenter | Paper |
 |:----:|:----:|:--------:|:---------:|:-----:|
-| July 12, 2017 | 11:00-12:00 | TBA | Ben Loh | [Compositional Shape Analysis by means of Bi-Abduction](https://github.com/UCL-PPLV/vamp-reading/blob/master/Calcagno-al-POPL09.pdf) |
-| July 19, 2017 | 11:00-12:00 | TBA | George Pirlea | [PSYNC: A partially synchronous language for fault-tolerant distributed algorithms](https://github.com/UCL-PPLV/vamp-reading/blob/master/Dragoi-al-POPL16.pdf) |
+| July 12, 2017 | 11:00-12:00 | 1st floor HUB, 66-72 Gower Street | Ben Loh | [Compositional Shape Analysis by means of Bi-Abduction](https://github.com/UCL-PPLV/vamp-reading/blob/master/Calcagno-al-POPL09.pdf) |
+| July 19, 2017 | 11:00-12:00 | 1st floor HUB, 66-72 Gower Street | George Pirlea | [PSYNC: A partially synchronous language for fault-tolerant distributed algorithms](https://github.com/UCL-PPLV/vamp-reading/blob/master/Dragoi-al-POPL16.pdf) |
 | July 28, 2017  | - | - | - | no meeting |
-| Aug 2, 2017 | 11:00-12:00 | TBA | Jorge Botto | [CakeML: A Verified Implementation of ML](https://github.com/UCL-PPLV/vamp-reading/blob/master/Kumar-al-POPL14.pdf) |
+| Aug 2, 2017 | 11:00-12:00 | 5.13 MPEB | Jorge Botto | [CakeML: A Verified Implementation of ML](https://github.com/UCL-PPLV/vamp-reading/blob/master/Kumar-al-POPL14.pdf) |
 | Aug 9, 2017 | 11:00-12:00 | TBA | TBA | TBA |
 | Aug 16, 2017 | 11:00-12:00 | TBA | TBA | TBA |
 | Aug 23, 2017 | 11:00-12:00 | TBA | TBA | TBA |

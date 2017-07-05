@@ -1,6 +1,6 @@
 Welcome to the **ReVaMP** club.
 
-This collection of wiki pages and references is dedicated to the **Re**ading group meetings on the subject of **V**erification **A**nd **M**echanized **P**roofs, conducted by the members of UCL CS department.
+This collection of wiki pages and references is dedicated to the **Re**ading group meetings on the subject of **V**erification **a**nd **M**echanized **P**roofs, conducted by the members of UCL CS department.
 
 ## Meetings and Topics
 

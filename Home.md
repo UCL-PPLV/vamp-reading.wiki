@@ -10,7 +10,7 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 |:----:|:----:|:--------:|:---------:|:-----:|
 | 12/07/2017 | 11:00-12:00 | 1st floor HUB, 66-72 Gower Street | Ben Loh | [Compositional Shape Analysis by means of Bi-Abduction](https://github.com/UCL-PPLV/vamp-reading/blob/master/Calcagno-al-POPL09.pdf) |
 | 19/07/2017 | 11:00-12:00 | 1st floor HUB, 66-72 Gower Street | George Pirlea | [PSYNC: A partially synchronous language for fault-tolerant distributed algorithms](https://github.com/UCL-PPLV/vamp-reading/blob/master/Dragoi-al-POPL16.pdf) |
-| 28/07/2017  | TBA | 11:00-12:00 | Qin Yu | [Concurrent Separation Logic and Operational Semantics](https://github.com/UCL-PPLV/vamp-reading/blob/master/Vafeiadis-MFPS11.pdf) |
+| 26/07/2017  | TBA | 11:00-12:00 | Qin Yu | [Concurrent Separation Logic and Operational Semantics](https://github.com/UCL-PPLV/vamp-reading/blob/master/Vafeiadis-MFPS11.pdf) |
 | 2/08/2017 | 11:00-12:00 | 5.13 MPEB | Jorge Botto | [CakeML: A Verified Implementation of ML](https://github.com/UCL-PPLV/vamp-reading/blob/master/Kumar-al-POPL14.pdf) |
 | 9/08/2017 | 11:00-12:00 | TBA | TBA | TBA |
 | 16/08/2017 | 11:00-12:00 | TBA | TBA | TBA |
